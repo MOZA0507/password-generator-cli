@@ -1,0 +1,27 @@
+# Ejecutables generados por Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Carpetas de build
+bin/
+build/
+dist/
+
+# Archivos generados por sistemas
+.DS_Store
+
+# Archivos temporales de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de módulos (NO ignores go.sum)
+vendor/
+
+*.json
